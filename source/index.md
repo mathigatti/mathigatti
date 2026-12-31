@@ -6,7 +6,7 @@ preview_image: images/preview.jpg
 
 <div class="intro">
 <p class="lead-text">I make computers talk, sing and listen.</p>
-<p>I'm a machine learning engineer in Buenos Aires, working on audio, video and language. By day I build systems that extract data from ads at <a href="https://openbrand.com">OpenBrand</a>. Before that I worked on AI singing at <a href="https://covers.ai">mayk.it</a> and text to speech at <a href="https://fakeyou.com">FakeYou</a>. At 18 I built a <a href="https://youtu.be/2TdsMe_1JtU?t=337">machine that moved my arm to play the piano</a>, and I still like that kind of project.</p>
+<p>I'm a machine learning engineer in Buenos Aires, working on audio, video and language. By day I build systems that extract data from ads at <a href="https://openbrand.com">OpenBrand</a>. Before that I worked on AI singing at <a href="https://covers.ai">mayk.it</a> and text to speech at <a href="https://fakeyou.com">FakeYou</a>. I am the type of person who tries to build a <a href="https://youtu.be/2TdsMe_1JtU?t=337">machine</a> that stimulates your muscles to play the piano.</p>
 <p>My open source work has been used in research on singing synthesis and content moderation.</p>
 <p><a href="mailto:mathigatti@gmail.com">Email</a> · <a href="https://github.com/mathigatti">GitHub</a> · <a href="https://x.com/mathigatti">X</a> · <a href="https://www.linkedin.com/in/mathigatti">LinkedIn</a> · <a href="https://youtube.com/mathigatti">YouTube</a></p>
 </div>
