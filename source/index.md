@@ -74,7 +74,7 @@ More in the [archives](/archives).
 
 - [Brain's Cut](https://vimeo.com/250628033): Visuals and music controlled by brain and body activity
 
-- [bu3nAmigue](https://www.youtube.com/watch?v=stfLFoA8maM): Live coded music and visuals with [solquemal](https://solquemal.com) and [pablitx](https://pablitx.com/)
+- [bu3nAmigue](https://www.youtube.com/watch?v=stfLFoA8maM): Live coded music and visuals with [Sol Sarratea](https://solsarratea.world/) and [pablitx](https://pablitx.com/)
 
 # Press
 

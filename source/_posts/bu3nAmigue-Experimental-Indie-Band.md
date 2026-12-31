@@ -6,7 +6,7 @@ cover_image: images/bu3namigue.jpg
 description: An artistic collective focused on live coding
 ---
 
-On december 2019, [solquemal](https://solquemal.com), [pablito](https://www.instagram.com/plabarta_/) and me formed bu3nAmigue, an artistic collective focused on live coding.
+On december 2019, [Sol Sarratea](https://solsarratea.world/), [pablito](https://www.instagram.com/plabarta_/) and me formed bu3nAmigue, an artistic collective focused on live coding.
 
 <a href="https://www.youtube.com/watch?v=stfLFoA8maM"><img src="https://i.ytimg.com/vi/stfLFoA8maM/maxresdefault.jpg" width="100%" border="5" /></a>
 
