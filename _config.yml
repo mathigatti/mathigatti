@@ -3,10 +3,10 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Mathias Gatti
+title: Mathi Gatti
 subtitle: ''
-description: 'Freelance Data Scientist and Creative Coder'
-keywords: 'data scientist, python, web scraping, freelance, creative coder'
+description: 'Machine learning engineer working on audio, video and language'
+keywords: 'machine learning engineer, audio, speech synthesis, music, python, creative coder'
 author: Mathias Gatti
 language: en
 timezone: ''
@@ -26,7 +26,6 @@ menu:
   home: /
   archives: /archives
   about: /about
-  reviews: /reviews
 
 sitemap:
   path: sitemap.xml
